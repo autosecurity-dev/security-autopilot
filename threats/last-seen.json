@@ -1,7 +1,7 @@
 {
   "@babel/core": "8.1.5",
   "async": "3.2.6",
-  "axios": "1.21.1",
+  "axios": "1.22.0",
   "bcrypt": "6.0.0",
   "bluebird": "3.7.2",
   "chalk": "6.0.1",
@@ -31,10 +31,10 @@
   "mkdirp": "3.0.1",
   "mocha": "12.0.3",
   "moment": "2.31.0",
-  "mongoose": "9.13.1",
+  "mongoose": "9.13.2",
   "morgan": "1.12.1",
   "multer": "2.5.0",
-  "mysql2": "3.26.0",
+  "mysql2": "3.26.1",
   "next": "16.5.0",
   "node-fetch": "3.3.2",
   "node-ipc": "14.0.0",
@@ -42,7 +42,7 @@
   "nuxt": "4.7.1",
   "passport": "0.7.0",
   "pg": "8.23.1",
-  "prettier": "3.10.1",
+  "prettier": "3.10.2",
   "react": "19.3.1",
   "react-dom": "19.3.1",
   "redis": "6.4.0",
@@ -59,6 +59,6 @@
   "ua-parser-js": "2.0.10",
   "underscore": "1.13.8",
   "vite": "8.4.1",
-  "vue": "3.5.46",
+  "vue": "3.5.47",
   "webpack": "5.113.0"
 }
