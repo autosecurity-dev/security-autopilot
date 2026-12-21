@@ -38,7 +38,7 @@
   "next": "16.5.3",
   "node-fetch": "3.3.2",
   "node-ipc": "14.0.0",
-  "nodemailer": "10.6.8",
+  "nodemailer": "10.6.10",
   "nuxt": "4.7.1",
   "passport": "0.7.0",
   "pg": "8.23.1",
@@ -48,7 +48,7 @@
   "redis": "6.4.0",
   "request": "2.88.2",
   "rimraf": "6.1.6",
-  "rollup": "5.1.0",
+  "rollup": "5.2.0",
   "rxjs": "7.8.2",
   "semver": "7.8.6",
   "socket.io": "4.8.4",
@@ -58,7 +58,7 @@
   "typescript": "7.1.2",
   "ua-parser-js": "2.0.11",
   "underscore": "1.13.8",
-  "vite": "8.4.4",
+  "vite": "8.4.5",
   "vue": "3.5.48",
   "webpack": "5.114.1"
 }
