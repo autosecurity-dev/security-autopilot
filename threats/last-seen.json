@@ -58,7 +58,7 @@
   "typescript": "7.1.2",
   "ua-parser-js": "2.0.11",
   "underscore": "1.13.9",
-  "vite": "8.4.5",
+  "vite": "8.4.6",
   "vue": "3.5.48",
   "webpack": "5.114.3"
 }
