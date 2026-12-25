@@ -38,7 +38,7 @@
   "next": "16.5.3",
   "node-fetch": "3.3.2",
   "node-ipc": "14.0.0",
-  "nodemailer": "11.1.0",
+  "nodemailer": "11.2.0",
   "nuxt": "4.7.1",
   "passport": "0.7.0",
   "pg": "8.23.1",
@@ -60,5 +60,5 @@
   "underscore": "1.13.9",
   "vite": "8.4.6",
   "vue": "3.5.48",
-  "webpack": "5.114.3"
+  "webpack": "5.114.4"
 }
